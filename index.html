@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tomb of the Mask Web</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="hud">
+    <h1>Tomb of the Mask</h1>
+    <div id="score">Монеты: <span id="score-val">0</span></div>
+    <div id="best">Рекорд: <span id="best-val">0</span></div>
+    <div id="controls">
+      <button id="up">▲</button>
+      <div>
+        <button id="left">◀</button>
+        <button id="down">▼</button>
+        <button id="right">▶</button>
+      </div>
+    </div>
+    <button id="restart">Перезапуск</button>
+  </div>
+
+  <canvas id="game"></canvas>
+
+  <script src="game.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+:root {
+  --bg: #060b1a;
+  --wall: #111b2c;
+  --player: #00f5a0;
+  --enemy: #ff5b5b;
+  --coin: #ffe066;
+  --text: #e8f0ff;
+  --accent: #00e6a6;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(180deg, #040a16 0%, #081326 100%);
+  color: var(--text);
+  font-family: "Inter", Arial, sans-serif;
+  overflow: hidden;
+  height: 100vh;
+}
+
+#hud {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  background: rgba(8, 14, 30, 0.7);
+  backdrop-filter: blur(6px);
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+  z-index: 5;
+}
+
+#hud h1 {
+  margin: 0 0 8px;
+  color: var(--accent);
+  font-size: 18px;
+}
+
+#score, #best {
+  margin-bottom: 4px;
+}
+
+#controls {
+  margin-top: 8px;
+  text-align: center;
+}
+
+#controls button {
+  background: #111b2c;
+  color: var(--text);
+  border: none;
+  border-radius: 8px;
+  margin: 4px;
+  font-size: 18px;
+  padding: 8px 12px;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+#restart {
+  margin-top: 8px;
+  width: 100%;
+  background: #15263a;
+  border: none;
+  color: var(--accent);
+  border-radius: 8px;
+  padding: 8px;
+  cursor: pointer;
+}
+
+#game {
+  display: block;
+  margin: auto;
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: var(--bg);
+  box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+  border-radius: 12px;
+}
